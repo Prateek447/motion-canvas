@@ -1,0 +1,106 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "kf0",
+      "targetTime": 1
+    },
+    {
+      "name": "kf1",
+      "targetTime": 22
+    },
+    {
+      "name": "kf2",
+      "targetTime": 33
+    },
+    {
+      "name": "kf3",
+      "targetTime": 52
+    },
+    {
+      "name": "kf4",
+      "targetTime": 97
+    },
+    {
+      "name": "kf5",
+      "targetTime": 117
+    },
+    {
+      "name": "kf6",
+      "targetTime": 137
+    },
+    {
+      "name": "kf7",
+      "targetTime": 157
+    },
+    {
+      "name": "kf8",
+      "targetTime": 177
+    },
+    {
+      "name": "kf9",
+      "targetTime": 197
+    },
+    {
+      "name": "kf10",
+      "targetTime": 209
+    },
+    {
+      "name": "kf11",
+      "targetTime": 229
+    },
+    {
+      "name": "kf12",
+      "targetTime": 249
+    },
+    {
+      "name": "kf13",
+      "targetTime": 259
+    },
+    {
+      "name": "kf14",
+      "targetTime": 269
+    },
+    {
+      "name": "kf15",
+      "targetTime": 289
+    },
+    {
+      "name": "kf16",
+      "targetTime": 309
+    },
+    {
+      "name": "kf17",
+      "targetTime": 329
+    },
+    {
+      "name": "kf18",
+      "targetTime": 339
+    },
+    {
+      "name": "kf19",
+      "targetTime": 357
+    },
+    {
+      "name": "kf20",
+      "targetTime": 377
+    },
+    {
+      "name": "kf21",
+      "targetTime": 401
+    },
+    {
+      "name": "kf22",
+      "targetTime": 421
+    },
+    {
+      "name": "kf23",
+      "targetTime": 441
+    },
+    {
+      "name": "endSection",
+      "targetTime": 480
+    }
+  ],
+  "seed": 3730407578
+}

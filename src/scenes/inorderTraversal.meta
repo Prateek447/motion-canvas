@@ -1,0 +1,118 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "kf0",
+      "targetTime": 1
+    },
+    {
+      "name": "kf1",
+      "targetTime": 7
+    },
+    {
+      "name": "kf2",
+      "targetTime": 11
+    },
+    {
+      "name": "kf3",
+      "targetTime": 13
+    },
+    {
+      "name": "kf4",
+      "targetTime": 17
+    },
+    {
+      "name": "kf5",
+      "targetTime": 20
+    },
+    {
+      "name": "kf6",
+      "targetTime": 24
+    },
+    {
+      "name": "kf7",
+      "targetTime": 27
+    },
+    {
+      "name": "kf8",
+      "targetTime": 29
+    },
+    {
+      "name": "kf9",
+      "targetTime": 31
+    },
+    {
+      "name": "kf10",
+      "targetTime": 33
+    },
+    {
+      "name": "kf11",
+      "targetTime": 36
+    },
+    {
+      "name": "kf12",
+      "targetTime": 39
+    },
+    {
+      "name": "kf13",
+      "targetTime": 41
+    },
+    {
+      "name": "kf14",
+      "targetTime": 43
+    },
+    {
+      "name": "kf15",
+      "targetTime": 45
+    },
+    {
+      "name": "kf16",
+      "targetTime": 47
+    },
+    {
+      "name": "kf17",
+      "targetTime": 49
+    },
+    {
+      "name": "kf18",
+      "targetTime": 51
+    },
+    {
+      "name": "kf19",
+      "targetTime": 53
+    },
+    {
+      "name": "kf20",
+      "targetTime": 55
+    },
+    {
+      "name": "kf21",
+      "targetTime": 57
+    },
+    {
+      "name": "kf22",
+      "targetTime": 58
+    },
+    {
+      "name": "kf23",
+      "targetTime": 61
+    },
+    {
+      "name": "kf24",
+      "targetTime": 62
+    },
+    {
+      "name": "kf25",
+      "targetTime": 64
+    },
+    {
+      "name": "kf26",
+      "targetTime": 66
+    },
+    {
+      "name": "endSection",
+      "targetTime": 71
+    }
+  ],
+  "seed": 5183692430
+}

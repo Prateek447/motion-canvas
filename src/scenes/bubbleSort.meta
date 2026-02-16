@@ -1,0 +1,142 @@
+{
+  "version": 0,
+  "timeEvents": [
+    {
+      "name": "kf0",
+      "targetTime": 1
+    },
+    {
+      "name": "kf1",
+      "targetTime": 4
+    },
+    {
+      "name": "kf2",
+      "targetTime": 7
+    },
+    {
+      "name": "kf3",
+      "targetTime": 10
+    },
+    {
+      "name": "kf4",
+      "targetTime": 14
+    },
+    {
+      "name": "kf5",
+      "targetTime": 17
+    },
+    {
+      "name": "kf6",
+      "targetTime": 20
+    },
+    {
+      "name": "kf7",
+      "targetTime": 23
+    },
+    {
+      "name": "kf8",
+      "targetTime": 26
+    },
+    {
+      "name": "kf9",
+      "targetTime": 29
+    },
+    {
+      "name": "kf10",
+      "targetTime": 33
+    },
+    {
+      "name": "kf11",
+      "targetTime": 36
+    },
+    {
+      "name": "kf12",
+      "targetTime": 39
+    },
+    {
+      "name": "kf13",
+      "targetTime": 42
+    },
+    {
+      "name": "kf14",
+      "targetTime": 45
+    },
+    {
+      "name": "kf15",
+      "targetTime": 48
+    },
+    {
+      "name": "kf16",
+      "targetTime": 51
+    },
+    {
+      "name": "kf17",
+      "targetTime": 54
+    },
+    {
+      "name": "kf18",
+      "targetTime": 58
+    },
+    {
+      "name": "kf19",
+      "targetTime": 61
+    },
+    {
+      "name": "kf20",
+      "targetTime": 64
+    },
+    {
+      "name": "kf21",
+      "targetTime": 67
+    },
+    {
+      "name": "kf22",
+      "targetTime": 70
+    },
+    {
+      "name": "kf23",
+      "targetTime": 73
+    },
+    {
+      "name": "kf24",
+      "targetTime": 76
+    },
+    {
+      "name": "kf25",
+      "targetTime": 80
+    },
+    {
+      "name": "kf26",
+      "targetTime": 83
+    },
+    {
+      "name": "kf27",
+      "targetTime": 86
+    },
+    {
+      "name": "kf28",
+      "targetTime": 89
+    },
+    {
+      "name": "kf29",
+      "targetTime": 92
+    },
+    {
+      "name": "kf30",
+      "targetTime": 95
+    },
+    {
+      "name": "kf31",
+      "targetTime": 98
+    },
+    {
+      "name": "kf32",
+      "targetTime": 101
+    },
+    {
+      "name": "endSection",
+      "targetTime": 108
+    }
+  ],
+  "seed": 900469357
+}
